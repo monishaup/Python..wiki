@@ -7,7 +7,9 @@ The print statement also works for integers. We use the python command to start
 the interpreter.
 
 python
+
 print(4)
+
 4
 
 If you are not sure what type a value has, the interpreter can tell you.
